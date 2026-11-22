@@ -465,13 +465,14 @@ export default function AlphabetArcsRoute() {
       themeToggle.textContent = dark ? "☀️ Light Mode" : "🌙 Dark Mode";
       try {
         localStorage.setItem("alphabet-arcs-theme", dark ? "dark" : "light");
-      } catch {}
+      } catch {console.error();
+      }
       renderVisualization(getLetters(input.value));
     }
 
     function getDownloadFilename(extension) {
       const name = input.value.trim();
-      const safeName = name.replace(/[<>:"/\\|?*\x00-\x1F]/g, "").trim();
+      const safeName = name;//.replace(/[<>:"/\\|?*\x00-\x1F]/g, "").trim();
       return `${safeName ? "alphabet-arcs_" + safeName : "alphabet-arcs"}.${extension}`;
     }
 
@@ -571,7 +572,8 @@ export default function AlphabetArcsRoute() {
     let savedTheme = "light";
     try {
       savedTheme = localStorage.getItem("alphabet-arcs-theme") || "light";
-    } catch {}
+    } catch {console.error();
+    }
     appEl.classList.toggle("dark", savedTheme === "dark");
     themeToggle.textContent = savedTheme === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
 
