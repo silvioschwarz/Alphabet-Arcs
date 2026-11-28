@@ -676,11 +676,6 @@ export default function AlphabetArcsRoute() {
             berechnete Lebenszahl.
           </p>
         </section>
-
-        <section className="card letterdetails">
-          <h2 className="section-heading">Buchstaben im Detail</h2>
-          <div className="letter-details" id="letterDetails"></div>
-        </section>
       </div>
     </div>
   );

@@ -10,7 +10,7 @@
   --line: #ded8eb;
   --shadow: 0 12px 40px rgba(51, 34, 90, .07);
 
-  padding: 24px 18px 40px;
+  padding: 16px 18px 8px;
   border-radius: 20px;
   background:
     radial-gradient(ellipse at 50% 0%, rgba(143, 105, 240, .12), transparent 55%),
